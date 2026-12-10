@@ -1,6 +1,6 @@
 cask "secretkeeper" do
-  version "1.1.19,101"
-  sha256 "e55b0ab7207f73be143395dce80e0f5fe6557d74ba5d32c76d083ace4f4fe181"
+  version "1.2.0,111"
+  sha256 "e7f80eed8b18533f687132da6ac997061f73fde7debf4e2cd59ff15c93f687e1"
 
   url "https://secretkeeper.net/downloadfiles/SecretKeeper-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Secret Keeper"
