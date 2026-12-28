@@ -1,6 +1,6 @@
 cask "tetatet" do
-  version "1.2.83,600"
-  sha256 "16e85baef1cdf69dc05c2997d52ae48687bb76ee5d00b6475dcba751eaec052d"
+  version "1.2.117,635"
+  sha256 "bec3ef3fe56df8022c97189de13edba8f68e9917e057b0d4ede55448bd34af65"
 
   url "https://tetatet.app/downloadfiles/TetatetChat-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Tetatet Chat"
