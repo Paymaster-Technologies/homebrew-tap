@@ -1,6 +1,6 @@
 cask "inputfixer" do
-  version "1.1.36,72"
-  sha256 "33e41394d968717688050bbc91fd551f8ecb5c6c2ca36ab12f737e323283fc3d"
+  version "1.1.53,89"
+  sha256 "f4fec4f728aa47f0d3cf77998c11adc278544505aeb87efc23442857bf7cc32d"
 
   url "https://inputfixer.com/downloadfiles/InputFixer-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Input Fixer"
