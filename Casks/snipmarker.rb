@@ -1,6 +1,6 @@
 cask "snipmarker" do
-  version "1.1.16,45"
-  sha256 "e86d4eaa06ee144687770478c023f3388610bc5227896b218465a67286ccc542"
+  version "1.1.36,65"
+  sha256 "4d94d3b491dfd468e04e9d2b9f4cb6a9dd87e8cbb06b2f411ee491cf94874014"
 
   url "https://snipmarker.com/downloadfiles/SnipMarker-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Snip Marker"
